@@ -85,11 +85,6 @@ $ fun_fact
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ahemon09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5ff&icon_color=7c5cff&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahemon09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9" alt="Top languages"/>
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=ahemon09&theme=tokyonight&hide_border=true&background=0d1117&ring=00e5ff&fire=7c5cff&currStreakLabel=00e5ff" alt="GitHub streak"/>
 
 </div>
